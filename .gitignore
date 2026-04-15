@@ -1,0 +1,5 @@
+*.ini
+/target/
+.classpath
+.project
+*.prefs
